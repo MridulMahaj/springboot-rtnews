@@ -1,0 +1,22 @@
+
+server:
+  port: 8080
+
+rapidapi:
+  host: real-time-news-data.p.rapidapi.com
+  key: 9cb6c6a87emsh4727300e9669c37p183e4fjsnb0d86498bad2  # set env var RAPIDAPI_KEY or override here
+  base-url: https://${rapidapi.host}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+
+logging:
+  level:
+    root: INFO
+    com.example.rtnews: DEBUG
